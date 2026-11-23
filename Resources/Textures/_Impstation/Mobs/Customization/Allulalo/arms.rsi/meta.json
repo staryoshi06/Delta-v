@@ -16,23 +16,43 @@
             "directions": 4
         },
         {
-            "name": "allulaloArmSplit1",
+            "name": "allulaloArmSplit1Left",
             "directions": 4
         },
         {
-            "name": "allulaloArmSplit2",
+            "name": "allulaloArmSplit1Right",
             "directions": 4
         },
         {
-            "name": "allulaloArmOwl1",
+            "name": "allulaloArmSplit2Left",
             "directions": 4
         },
         {
-            "name": "allulaloArmOwl2",
+            "name": "allulaloArmSplit2Right",
             "directions": 4
         },
         {
-            "name": "allulaloArmOwl3",
+            "name": "allulaloArmOwl1Left",
+            "directions": 4
+        },
+        {
+            "name": "allulaloArmOwl1Right",
+            "directions": 4
+        },
+        {
+            "name": "allulaloArmOwl2Left",
+            "directions": 4
+        },
+        {
+            "name": "allulaloArmOwl2Right",
+            "directions": 4
+        },
+        {
+            "name": "allulaloArmOwl3Left",
+            "directions": 4
+        },
+        {
+            "name": "allulaloArmOwl3Right",
             "directions": 4
         }
     ]

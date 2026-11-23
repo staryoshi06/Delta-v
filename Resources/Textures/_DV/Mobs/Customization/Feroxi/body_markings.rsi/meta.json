@@ -12,11 +12,19 @@
             "directions": 4
         },
         {
-            "name": "feroxi-arm-stripes-blitz",
+            "name": "feroxi-arm-stripes-blitz_left",
             "directions": 4
         },
         {
-            "name": "feroxi-leg-stripes-blitz",
+            "name": "feroxi-arm-stripes-blitz_right",
+            "directions": 4
+        },
+        {
+            "name": "feroxi-leg-stripes-blitz_left",
+            "directions": 4
+        },
+        {
+            "name": "feroxi-leg-stripes-blitz_right",
             "directions": 4
         },
         {
@@ -32,11 +40,19 @@
             "directions": 4
         },
         {
-            "name": "feroxi-arm-stripes-tiger",
+            "name": "feroxi-arm-stripes-tiger_left",
             "directions": 4
         },
         {
-            "name": "feroxi-leg-stripes-tiger",
+            "name": "feroxi-arm-stripes-tiger_right",
+            "directions": 4
+        },
+        {
+            "name": "feroxi-leg-stripes-tiger_left",
+            "directions": 4
+        },
+        {
+            "name": "feroxi-leg-stripes-tiger_right",
             "directions": 4
         },
         {

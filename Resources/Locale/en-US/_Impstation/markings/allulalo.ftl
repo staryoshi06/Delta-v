@@ -32,39 +32,87 @@ marking-AllulaloEyesUnshaded = Eyes (Glowing)
 marking-AllulaloEyesUnshaded-allulaloEyesUnshadedLeft = Left eye
 marking-AllulaloEyesUnshaded-allulaloEyesUnshadedRight = Right eye
 
+# Delta V: Split wing and leg  markings into left and right
+#
+# Default Wings
+# AllulaloWingsDefault -> AllulaloWingsDefaultLeft, AllulaloWingsDefaultRight
+# allulaloArmDefaultLeft and allulaloArmDefaultRight moved to respective markings
+# Default Wings -> Left Default Wing, Right Default Wing
+# Wing (Left), Wing (Right) -> Wing, Wing
+#
+# Split Wings
+# AllulaloWingsSplit -> AllulaloWingsSplitLeft, AllulaloWingsSplitRight
+# allulaloArmSplit1 -> allulaloArmSplit1Left, allulaloArmSplit1Right
+# allulaloArmSplit2 -> allulaloArmSplit2Left, allulaloArmSplit2Right
+# Split Wings -> Left Split Wing, Right Split Wing
+#
+# Diving Wings
+# AllulaloWingsOwl -> AllulaloWingsOwlLeft, AllulaloWingsOwlRight
+# allulaloArmOwl1 -> allulaloArmOwl1Left, allulaloArmOwl1Right
+# allulaloArmOwl2 -> allulaloArmOwl2Left, allulaloArmOwl2Right
+# allulaloArmOwl3 -> allulaloArmOwl3Left, allulaloArmOwl3Right
+# Diving Wings -> Left Diving Wing, Right Diving Wing
+#
+# Underbelly Legs
+# AllulaloLegUnderbellyDefault -> AllulaloLegUnderbellyDefaultLeft, AllulaloLegUnderbellyDefaultRight
+# (Markings) Underbelly -> Left Leg Underbelly, Right Leg Underbelly
+# (Colour regions) left leg underbelly, right leg underbelly -> Underbelly, Underbelly
+#
+# Excessive Feathers
+# AllulaloLegPlumage -> AllulaloLegPlumageLeft, AllulaloLegPlumageright
+# Excessive Feathers -> Left Leg Excessive Feathers, Right Leg Excessive Feathers
+# allulaloLegPlumage -> allulaloLegPlumageLeft, allulaloLegPlumageRight
+# plumage -> Plumage
+
 # RArm
 
-marking-AllulaloWingsDefault = Default Wings
-marking-AllulaloWingsDefault-allulaloArmDefaultRight = Wing (Right)
-marking-AllulaloWingsDefault-allulaloArmDefaultLeft = Wing (Left)
+marking-AllulaloWingsDefaultRight = Right Default Wing
+marking-AllulaloWingsDefaultRight-allulaloArmDefaultRight = Wing
 
-marking-AllulaloWingsSplit = Split Wings
-marking-AllulaloWingsSplit-allulaloArmSplit1 = Lower feathers
-marking-AllulaloWingsSplit-allulaloArmSplit2 = Upper feathers
+marking-AllulaloWingsSplitRight = Right Split Wing
+marking-AllulaloWingsSplitRight-allulaloArmSplit1Right = Lower feathers
+marking-AllulaloWingsSplitRight-allulaloArmSplit2Right= Upper feathers
 
-marking-AllulaloWingsOwl = Diving Wings
-marking-AllulaloWingsOwl-allulaloArmOwl1 = Middle feathers
-marking-AllulaloWingsOwl-allulaloArmOwl2 = Pattern feathers
-marking-AllulaloWingsOwl-allulaloArmOwl3 = Flight feathers
+marking-AllulaloWingsOwlRight = Right Diving Wing
+marking-AllulaloWingsOwlRight-allulaloArmOwl1Right = Middle feathers
+marking-AllulaloWingsOwlRight-allulaloArmOwl2Right = Pattern feathers
+marking-AllulaloWingsOwlRight-allulaloArmOwl3Right = Flight feathers
 
 # LArm
 
+marking-AllulaloWingsDefaultLeft = Left Default Wing
+marking-AllulaloWingsDefaultLeft-allulaloArmDefaultLeft = Wing
+
+marking-AllulaloWingsSplitLeft = Left Split Wing
+marking-AllulaloWingsSplitLeft-allulaloArmSplit1Left = Lower feathers
+marking-AllulaloWingsSplitLeft-allulaloArmSplit2Left = Upper feathers
+
+marking-AllulaloWingsOwlLeft = Left Diving Wing
+marking-AllulaloWingsOwlLeft-allulaloArmOwl1Left = Middle feathers
+marking-AllulaloWingsOwlLeft-allulaloArmOwl2Left = Pattern feathers
+marking-AllulaloWingsOwlLeft-allulaloArmOwl3Left = Flight feathers
+
 # RLeg
+
+marking-AllulaloLegUnderbellyDefaultRight= Right Leg Underbelly 
+marking-AllulaloLegUnderbellyDefaultRight-allulaloLegUnderbellyDefaultRight = Underbelly
+
+marking-AllulaloLegPlumageRight= Right Leg Excessive Feathers
+marking-AllulaloLegPlumageRight-allulaloLegPlumageRight = Plumage
 
 # LLeg
 
-marking-AllulaloLegUnderbellyDefault= Underbelly 
-marking-AllulaloLegUnderbellyDefault-allulaloLegUnderbellyDefaultLeft = left leg underbelly
-marking-AllulaloLegUnderbellyDefault-allulaloLegUnderbellyDefaultRight = right leg underbelly
+marking-AllulaloLegUnderbellyDefaultLeft= Left Leg Underbelly
+marking-AllulaloLegUnderbellyDefaultLeft-allulaloLegUnderbellyDefaultLeft = Underbelly
+
+marking-AllulaloLegPlumageLeft= Left Leg Excessive Feathers
+marking-AllulaloLegPlumageLeft-allulaloLegPlumageLeft = Plumage
 
 # UndergarmentBottom
 
 # UndergarmentTop
 
 # LFoot
-
-marking-AllulaloLegPlumage= Excessive Feathers
-marking-AllulaloLegPlumage-allulaloLegPlumage = plumage
 
 # RFoot
 

@@ -363,12 +363,13 @@
       required: true
       default: [ AllulaloTailDefault ]
     enum.HumanoidVisualLayers.LArm:
-      limit: 2
-      required: false
+      limit: 1  # Delta-V: Split wings into left and right
+      required: true  # Delta-V: Split wings into left and right
+      default: [ AllulaloWingsDefaultLeft ] # Delta-V: Split wings into left and right
     enum.HumanoidVisualLayers.RArm:
       limit: 1
       required: true
-      default: [ AllulaloWingsDefault ]
+      default: [ AllulaloWingsDefaultRight ] # Delta-V: Split wings into left and right
     enum.HumanoidVisualLayers.LLeg:
       limit: 2
       required: false

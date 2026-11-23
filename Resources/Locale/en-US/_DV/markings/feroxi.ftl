@@ -130,14 +130,22 @@ marking-FeroxiTorsoCountershadingF-feroxi-torso-countershading-f = Countershadin
 marking-FeroxiTorsoCountershadingM = Countershading (Masculine)
 marking-FeroxiTorsoCountershadingM-feroxi-torso-countershading-m = Countershading
 
-marking-FeroxiLegStripesBlitz = Calf Stripes
-marking-FeroxiLegStripesBlitz-feroxi-leg-stripes-blitz = Stripes
+marking-FeroxiLegStripesBlitzLeft = Left Calf Stripes
+marking-FeroxiLegStripesBlitzLeft-feroxi-leg-stripes-blitz_left = Stripes
+marking-FeroxiLegStripesBlitzRight = Right Calf Stripes
+marking-FeroxiLegStripesBlitzRight-feroxi-leg-stripes-blitz_right = Stripes
 
-marking-FeroxiLegStripesTiger = Full Stripes
-marking-FeroxiLegStripesTiger-feroxi-leg-stripes-tiger = Stripes
+marking-FeroxiLegStripesTigerLeft = Left Full Stripes
+marking-FeroxiLegStripesTigerLeft-feroxi-leg-stripes-tiger_left = Stripes
+marking-FeroxiLegStripesTigerRight = Right Full Stripes
+marking-FeroxiLegStripesTigerRight-feroxi-leg-stripes-tiger_right = Stripes
 
-marking-FeroxiArmStripesBlitz = Shoulder Stripes
-marking-FeroxiArmStripesBlitz-feroxi-arm-stripes-blitz = Stripes
+marking-FeroxiArmStripesBlitzLeft = Left Shoulder Stripes
+marking-FeroxiArmStripesBlitzLeft-feroxi-arm-stripes-blitz_left = Stripes
+marking-FeroxiArmStripesBlitzRight = Right Shoulder Stripes
+marking-FeroxiArmStripesBlitzRight-feroxi-arm-stripes-blitz_right = Stripes
 
-marking-FeroxiArmStripesTiger = Full Stripes
-marking-FeroxiArmStripesTiger-feroxi-arm-stripes-tiger = Stripes
+marking-FeroxiArmStripesTigerLeft = Left Full Stripes
+marking-FeroxiArmStripesTigerLeft-feroxi-arm-stripes-tiger_left = Stripes
+marking-FeroxiArmStripesTigerRight = Right Full Stripes
+marking-FeroxiArmStripesTigerRight-feroxi-arm-stripes-tiger_right = Stripes

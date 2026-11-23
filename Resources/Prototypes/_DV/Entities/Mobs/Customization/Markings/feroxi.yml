@@ -325,37 +325,69 @@
 
 # Leg Markings
 - type: marking
-  id: FeroxiLegStripesBlitz
+  id: FeroxiLegStripesBlitzLeft
   bodyPart: LLeg
   groupWhitelist: [ Feroxi ]
   sprites:
   - sprite: _DV/Mobs/Customization/Feroxi/body_markings.rsi
-    state: feroxi-leg-stripes-blitz
+    state: feroxi-leg-stripes-blitz_left
 
 - type: marking
-  id: FeroxiLegStripesTiger
+  id: FeroxiLegStripesBlitzRight
+  bodyPart: RLeg
+  groupWhitelist: [ Feroxi ]
+  sprites:
+  - sprite: _DV/Mobs/Customization/Feroxi/body_markings.rsi
+    state: feroxi-leg-stripes-blitz_right
+
+- type: marking
+  id: FeroxiLegStripesTigerLeft
   bodyPart: LLeg
   groupWhitelist: [ Feroxi ]
   sprites:
   - sprite: _DV/Mobs/Customization/Feroxi/body_markings.rsi
-    state: feroxi-leg-stripes-tiger
+    state: feroxi-leg-stripes-tiger_left
+
+- type: marking
+  id: FeroxiLegStripesTigerRight
+  bodyPart: RLeg
+  groupWhitelist: [ Feroxi ]
+  sprites:
+  - sprite: _DV/Mobs/Customization/Feroxi/body_markings.rsi
+    state: feroxi-leg-stripes-tiger_right
 
 # Arm Markings
 - type: marking
-  id: FeroxiArmStripesBlitz
+  id: FeroxiArmStripesBlitzLeft
   bodyPart: LArm
   groupWhitelist: [ Feroxi ]
   sprites:
   - sprite: _DV/Mobs/Customization/Feroxi/body_markings.rsi
-    state: feroxi-arm-stripes-blitz
+    state: feroxi-arm-stripes-blitz_left
 
 - type: marking
-  id: FeroxiArmStripesTiger
+  id: FeroxiArmStripesBlitzRight
+  bodyPart: RArm
+  groupWhitelist: [ Feroxi ]
+  sprites:
+  - sprite: _DV/Mobs/Customization/Feroxi/body_markings.rsi
+    state: feroxi-arm-stripes-blitz_right
+
+- type: marking
+  id: FeroxiArmStripesTigerLeft
   bodyPart: LArm
   groupWhitelist: [ Feroxi ]
   sprites:
   - sprite: _DV/Mobs/Customization/Feroxi/body_markings.rsi
-    state: feroxi-arm-stripes-tiger
+    state: feroxi-arm-stripes-tiger_left
+
+- type: marking
+  id: FeroxiArmStripesTigerRight
+  bodyPart: RArm
+  groupWhitelist: [ Feroxi ]
+  sprites:
+  - sprite: _DV/Mobs/Customization/Feroxi/body_markings.rsi
+    state: feroxi-arm-stripes-tiger_right
 
 # Animated
 - type: marking

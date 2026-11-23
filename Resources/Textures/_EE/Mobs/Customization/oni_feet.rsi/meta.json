@@ -8,7 +8,11 @@
   },
   "states": [
     {
-      "name": "two_toes",
+      "name": "two_toes_left",
+      "directions": 4
+    },
+     {
+      "name": "two_toes_right",
       "directions": 4
     }
   ]

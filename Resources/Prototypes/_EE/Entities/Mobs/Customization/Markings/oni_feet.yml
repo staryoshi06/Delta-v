@@ -1,6 +1,11 @@
+# Delta-V: Split into Left and Right foot markings
+# Previously single marking
+# id: OniTwoToedFeet -> OniTwoToedFeetLeft, OniTwoToedFeetRight
+# state: two_toes -> two_toes_left, two_toes_right
+# bodyPart: LFoot -> LFoot, RFoot
 - type: marking
-  id: OniTwoToedFeet
-  bodyPart: RFoot # Can't be LFoot to avoid visual glitches
+  id: OniTwoToedFeetLeft
+  bodyPart: LFoot
   groupWhitelist: [Oni]
   coloring:
     default:
@@ -9,4 +14,19 @@
           color: "#454545"
   sprites:
   - sprite: _EE/Mobs/Customization/oni_feet.rsi
-    state: two_toes
+    state: two_toes_left
+
+
+- type: marking
+  id: OniTwoToedFeetRight
+  bodyPart: RFoot
+  groupWhitelist: [Oni]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#454545"
+  sprites:
+  - sprite: _EE/Mobs/Customization/oni_feet.rsi
+    state: two_toes_right
+# End Delta-V

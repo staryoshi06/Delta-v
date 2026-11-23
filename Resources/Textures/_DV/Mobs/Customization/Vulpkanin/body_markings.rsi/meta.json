@@ -32,35 +32,66 @@
             "directions": 4
         },
         {
-            "name": "points_hands",
+            "name": "points_hands_left",
+            "directions": 4
+        },{
+            "name": "points_hands_right",
             "directions": 4
         },
         {
-            "name": "points_feet",
+            "name": "points_feet_left",
             "directions": 4
         },
         {
-            "name": "points_sharp-arms",
+            "name": "points_feet_right",
             "directions": 4
         },
         {
-            "name": "points_sharp-legs",
+            "name": "points_sharp-arms_left",
             "directions": 4
         },
         {
-            "name": "points_fade-arms",
+            "name": "points_sharp-arms_right",
             "directions": 4
         },
         {
-            "name": "points_fade-legs",
+            "name": "points_sharp-legs_left",
             "directions": 4
         },
         {
-            "name": "points_crest-arms",
+            "name": "points_sharp-legs_right",
             "directions": 4
         },
         {
-            "name": "points_crest-legs",
+            "name": "points_fade-arms_left",
+            "directions": 4
+        },
+        {
+            "name": "points_fade-arms_right",
+            "directions": 4
+        },
+        {
+            "name": "points_fade-legs_left",
+            "directions": 4
+        },
+        {
+            "name": "points_fade-legs_right",
+            "directions": 4
+        },
+        {
+            "name": "points_crest-arms_left",
+            "directions": 4
+        },
+        {
+            "name": "points_crest-arms_right",
+            "directions": 4
+        },
+        {
+            "name": "points_crest-legs_left",
+            "directions": 4
+        },
+        {
+            "name": "points_crest-legs_right",
             "directions": 4
         }
     ]

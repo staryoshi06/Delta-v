@@ -174,30 +174,46 @@ marking-VulpBodyPointsSharp-points_sharp = Vulpkanin Points (sharp)
 marking-VulpBodyPointsSharp = Vulpkanin Points (sharp)
 
 
-marking-VulpPointsFeet-points_feet = Points Feet
-marking-VulpPointsFeet = Vulpkanin Points Feet
+marking-VulpPointsFeetLeft-points_feet_left = Points Left Foot
+marking-VulpPointsFeetLeft = Vulpkanin Points Left Foot
+marking-VulpPointsFeetRight-points_feet_right = Points Right Foot
+marking-VulpPointsFeetRight = Vulpkanin Points Right Foot
 
-marking-VulpPointsCrestLegs-points_crest-legs = Points (crest)
-marking-VulpPointsCrestLegs = Vulpkanin Points Legs (crest)
+marking-VulpPointsCrestLegsLeft-points_crest-legs_left = Points (crest)
+marking-VulpPointsCrestLegsLeft = Vulpkanin Points Left Leg (crest)
+marking-VulpPointsCrestLegsRight-points_crest-legs_right = Points (crest)
+marking-VulpPointsCrestLegsRight = Vulpkanin Points Right Leg (crest)
 
-marking-VulpPointsFadeLegs-points_fade-legs = Points (fade)
-marking-VulpPointsFadeLegs = Vulpkanin Points Legs (fade)
+marking-VulpPointsFadeLegsLeft-points_fade-legs_left = Points (fade)
+marking-VulpPointsFadeLegsLeft = Vulpkanin Points Left Leg (fade)
+marking-VulpPointsFadeLegsRight-points_fade-legs_right = Points (fade)
+marking-VulpPointsFadeLegsRight = Vulpkanin Points Right Leg (fade)
 
-marking-VulpPointsSharpLegs-points_sharp-legs = Points (sharp)
-marking-VulpPointsSharpLegs = Vulpkanin Points Legs (sharp)
+marking-VulpPointsSharpLegsLeft-points_sharp-legs_left = Points (sharp)
+marking-VulpPointsSharpLegsLeft = Vulpkanin Points Left Leg (sharp)
+marking-VulpPointsSharpLegsRight-points_sharp-legs_right = Points (sharp)
+marking-VulpPointsSharpLegsRight = Vulpkanin Points Right Leg (sharp)
 
 
-marking-VulpPointsHands-points_hands = Points Hands
-marking-VulpPointsHands = Vulpkanin Points Hands
+marking-VulpPointsHandsLeft-points_hands_left = Points Left Hand
+marking-VulpPointsHandsLeft = Vulpkanin Points Left Hand
+marking-VulpPointsHandsRight-points_hands_right = Points Right Hand
+marking-VulpPointsHandsRight = Vulpkanin Points Right Hand
 
-marking-VulpPointsCrestArms-points_crest-arms = Points (crest)
-marking-VulpPointsCrestArms = Vulpkanin Points Arms (crest)
+marking-VulpPointsCrestArmsLeft-points_crest-arms_left = Points (crest)
+marking-VulpPointsCrestArmsLeft = Vulpkanin Points Left Arm (crest)
+marking-VulpPointsCrestArmsRight-points_crest-arms_right = Points (crest)
+marking-VulpPointsCrestArmsRight = Vulpkanin Points Right Arm (crest)
 
-marking-VulpPointsFadeArms-points_fade-arms = Points (fade)
-marking-VulpPointsFadeArms = Vulpkanin Points Arms (fade)
+marking-VulpPointsFadeArmsLeft-points_fade-arms_left = Points (fade)
+marking-VulpPointsFadeArmsLeft = Vulpkanin Points Left Arm (fade)
+marking-VulpPointsFadeArmsRight-points_fade-arms_right = Points (fade)
+marking-VulpPointsFadeArmsRight = Vulpkanin Points Right Arm (fade)
 
-marking-VulpPointsSharpArms-points_sharp-arms = Points (sharp)
-marking-VulpPointsSharpArms = Vulpkanin Points Arms (sharp)
+marking-VulpPointsSharpArmsLeft-points_sharp-arms_left= Points (sharp)
+marking-VulpPointsSharpArmsLeft = Vulpkanin Points Left Arm (sharp)
+marking-VulpPointsSharpArmsRight-points_sharp-arms_right = Points (sharp)
+marking-VulpPointsSharpArmsRight = Vulpkanin Points Right Arm (sharp)
 
 
 marking-VulpHairAdhara = Adhara

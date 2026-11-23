@@ -94,68 +94,152 @@
     state: allulaloEyesUnshadedRight
   #shader: unshaded # Delta V - We don't have support for unshaded markings yet
 
+# Delta V - Split wing markings to left and right wings
+# 
+# Default Wings
+# id: AllulaloWingsDefault -> AllulaloWingsDefaultLeft, AllulaloWingsDefaultRight
+# bodyPart: RArm -> LArm, RArm
+# states allulaloArmDefaultLeft and allulaloArmDefaultRight split between the two markings
+#
+# Split Wings
+# id: AllulaloWingsSplit ->  AllulaloWingsSplitLeft,  AllulaloWingsSplitRight
+# bodyPart: RArm -> LArm, RArm
+# state: allulaloArmSplit1 -> allulaloArmSplit1_left, allulaloArmSplit1_right
+# state: allulaloArmSplit2 -> allulaloArmSplit2_left, allulaloArmSplit2_right
+#
+# Owl Wings
+# id: AllulaloWingsOwl -> AllulaloWingsOwlLeft, AllulaloWingsOwlRight
+# bodyPart: RArm -> LArm, RArm
+# state: allulaloArmOwl1 -> allulaloArmOwl1Left, allulaloArmOwl1Right
+# state: allulaloArmOwl2 -> allulaloArmOwl2Left, allulaloArmOwl2Right
+# state: allulaloArmOwl3 -> allulaloArmOwl3Left, allulaloArmOwl3Right
+
 # RArm
 
 - type: marking
-  id: AllulaloWingsDefault
+  id: AllulaloWingsDefaultRight
   bodyPart: RArm
   # markingCategory: Arms # Delta V - no longer necessary with Nubody
   groupWhitelist: [ Allulalo ] # Delta V - speciesRestriction to groupWhitelist due to Nubody
   sprites:
   - sprite: _Impstation/Mobs/Customization/Allulalo/arms.rsi
     state: allulaloArmDefaultRight
+
+- type: marking
+  id: AllulaloWingsSplitRight
+  bodyPart: RArm
+  # markingCategory: Arms # Delta V - no longer necessary with Nubody
+  groupWhitelist: [ Allulalo ] # Delta V - speciesRestriction to groupWhitelist due to Nubody
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Allulalo/arms.rsi
+    state: allulaloArmSplit1Right
+  - sprite: _Impstation/Mobs/Customization/Allulalo/arms.rsi
+    state: allulaloArmSplit2Right
+
+- type: marking
+  id: AllulaloWingsOwlRight
+  bodyPart: RArm
+  # markingCategory: Arms # Delta V - no longer necessary with Nubody
+  groupWhitelist: [ Allulalo ] # Delta V - speciesRestriction to groupWhitelist due to Nubody
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Allulalo/arms.rsi
+    state: allulaloArmOwl1Right
+  - sprite: _Impstation/Mobs/Customization/Allulalo/arms.rsi
+    state: allulaloArmOwl2Right
+  - sprite: _Impstation/Mobs/Customization/Allulalo/arms.rsi
+    state: allulaloArmOwl3Right
+
+# LArm
+
+- type: marking
+  id: AllulaloWingsDefaultLeft
+  bodyPart: LArm
+  # markingCategory: Arms # Delta V - no longer necessary with Nubody
+  groupWhitelist: [ Allulalo ] # Delta V - speciesRestriction to groupWhitelist due to Nubody
+  sprites:
   - sprite: _Impstation/Mobs/Customization/Allulalo/arms.rsi
     state: allulaloArmDefaultLeft
 
 - type: marking
-  id: AllulaloWingsSplit
-  bodyPart: RArm
+  id: AllulaloWingsSplitLeft
+  bodyPart: LArm
   # markingCategory: Arms # Delta V - no longer necessary with Nubody
   groupWhitelist: [ Allulalo ] # Delta V - speciesRestriction to groupWhitelist due to Nubody
   sprites:
   - sprite: _Impstation/Mobs/Customization/Allulalo/arms.rsi
-    state: allulaloArmSplit1
+    state: allulaloArmSplit1Left
   - sprite: _Impstation/Mobs/Customization/Allulalo/arms.rsi
-    state: allulaloArmSplit2
+    state: allulaloArmSplit2Left
 
 - type: marking
-  id: AllulaloWingsOwl
-  bodyPart: RArm
+  id: AllulaloWingsOwlLeft
+  bodyPart: LArm
   # markingCategory: Arms # Delta V - no longer necessary with Nubody
   groupWhitelist: [ Allulalo ] # Delta V - speciesRestriction to groupWhitelist due to Nubody
   sprites:
   - sprite: _Impstation/Mobs/Customization/Allulalo/arms.rsi
-    state: allulaloArmOwl1
+    state: allulaloArmOwl1Left
   - sprite: _Impstation/Mobs/Customization/Allulalo/arms.rsi
-    state: allulaloArmOwl2
+    state: allulaloArmOwl2Left
   - sprite: _Impstation/Mobs/Customization/Allulalo/arms.rsi
-    state: allulaloArmOwl3
+    state: allulaloArmOwl3Left
 
-# LArm
+
+# End Delta-V
+
+# Delta-V: Split leg markings into left and right legs
+# 
+# Underbelly
+# id: AllulaloLegUnderbellyDefault -> AllulaloLegUnderbellyDefaultLeft, AllulaloLegUnderbellyDefaultRight
+# bodyPart: LLeg -> LLeg, RLeg
+# states allulaloLegUnderbellyDefaultLeft and allulaloLegUnderbellyDefaultRight split between the two
+#
+# Plumage
+# id: AllulaloLegPlumage -> AllulaloLegPlumageLeft, AllulaloLegPlumageRight
+# bodyPart: LFoot -> LLeg and RLeg
+# state: allulaloLegPlumage -> allulaloLegPlumageLeft, allulaloLegPlumageRight
 
 # RLeg
 
-# LLeg
-
 - type: marking
-  id: AllulaloLegUnderbellyDefault
-  bodyPart: LLeg
+  id: AllulaloLegUnderbellyDefaultRight
+  bodyPart: RLeg
   # markingCategory: Legs # Delta V - no longer necessary with Nubody
   groupWhitelist: [ Allulalo ] # Delta V - speciesRestriction to groupWhitelist due to Nubody
   sprites:
   - sprite: _Impstation/Mobs/Customization/Allulalo/legs.rsi
     state: allulaloLegUnderbellyDefaultRight
-  - sprite: _Impstation/Mobs/Customization/Allulalo/legs.rsi
-    state: allulaloLegUnderbellyDefaultLeft
 
 - type: marking
-  id: AllulaloLegPlumage
-  bodyPart: LFoot #dont look at me
+  id: AllulaloLegPlumageRight
+  bodyPart: RLeg
   # markingCategory: Legs # Delta V - no longer necessary with Nubody
   groupWhitelist: [ Allulalo ] # Delta V - speciesRestriction to groupWhitelist due to Nubody
   sprites:
   - sprite: _Impstation/Mobs/Customization/Allulalo/legs.rsi
-    state: allulaloLegPlumage
+    state: allulaloLegPlumageRight
+
+# LLeg
+
+- type: marking
+  id: AllulaloLegUnderbellyDefaultLeft
+  bodyPart: LLeg
+  # markingCategory: Legs # Delta V - no longer necessary with Nubody
+  groupWhitelist: [ Allulalo ] # Delta V - speciesRestriction to groupWhitelist due to Nubody
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Allulalo/legs.rsi
+    state: allulaloLegUnderbellyDefaultLeft
+
+- type: marking
+  id: AllulaloLegPlumageLeft
+  bodyPart: LLeg
+  # markingCategory: Legs # Delta V - no longer necessary with Nubody
+  groupWhitelist: [ Allulalo ] # Delta V - speciesRestriction to groupWhitelist due to Nubody
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Allulalo/legs.rsi
+    state: allulaloLegPlumageLeft
+
+# End Delta-V
 
 # UndergarmentBottom
 

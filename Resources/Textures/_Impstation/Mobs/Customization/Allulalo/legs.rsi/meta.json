@@ -16,7 +16,11 @@
             "directions": 4
         },
         {
-            "name": "allulaloLegPlumage",
+            "name": "allulaloLegPlumageLeft",
+            "directions": 4
+        },
+        {
+            "name": "allulaloLegPlumageRight",
             "directions": 4
         }
     ]
